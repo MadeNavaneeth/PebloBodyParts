@@ -1,0 +1,12 @@
+# ninja log v5
+142	2275	7894700814360673	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	e08db934b7b987c8
+2277	3382	7894700824377588	C:/Users/nthy2/Peblo_BodyPartsMirror/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6r3ye85i/obj/arm64-v8a/libswappywrapper.so	cc98f497d7eda74f
+65	16341	7894700955139833	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	d0d1d52cdc2c7fba
+79	16349	7894700955322544	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	5dd9a29c9af0d9bc
+6	16442	7894700956300443	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	c8b21dd93bef322c
+130	16470	7894700956544591	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	89bfc927a9833497
+27	16592	7894700957801790	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	99ac5811d0c9bfe9
+98	16984	7894700961716067	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	4cce0c1ed3ae8a1b
+116	17059	7894700962538725	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	2474bd4f9da98164
+43	17175	7894700963597785	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	c356e19b1738f0df
+17176	17394	7894700965828853	C:/Users/nthy2/Peblo_BodyPartsMirror/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/6r3ye85i/obj/arm64-v8a/libgame.so	42e2cd8b8708068c
